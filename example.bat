@@ -1,0 +1,1 @@
+npx ts-node index.ts https://www.linkedin.com/pulse/when-shapes-dont-fit-modelling-team-interaction-honesty-rich-allen-fynhe/ markdown
